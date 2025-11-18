@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-K75ZN74');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="IMG/favicon.ico" />
+
+
+    <title>Landing Page - Ensino Médio</title>
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Ícones Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K75ZN74" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- ==================================================================================
+        HERO / HEADER | FALTA SOMENTE A IMAGEM JÁ RESOLVIDO NO MOBILE
+    ================================================================================== -->
+    <header class="hero-section position-relative">
+        <!-- Imagem de fundo -->
+        <img src="BANNER-DESK.webp" class="hero-bg d-none d-md-block" alt="Imagem hero">
+        <img src="IMG/banner-top-mobile.webp" class="hero-bg d-block d-md-none" alt="Imagem hero">
+
+        <div class="container h-100 d-flex align-items-center">
+            <div class="row w-100 align-items-center">
+
+                <!-- COLUNA TEXTO -->
+                <div class="col-lg-6 col-md-7 col-12 hero-content">
+                    <h1 class="hero-title">
+                        Ensino médio <br>
+                        e Pré-vestibular
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Agente aprova.<br>E aprova! </p>
+                    <hr class="hero-divider">
+                    <div class="hero-counter">
+                        <strong>+1200</strong><br>
+                        aprovações em vestibulares
+                    </div>
+
+                    <img src="IMG/logo.png" loading="lazy" alt="Selo Bolsas" class="cta-selo mt-4 d-block d-md-none">
+
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================================================================================
+        BLOCO TEXTO + CTA
+    ================================================================================== -->
+    <section class="section-texto-cta py-5">
+        <div class="container text-center">
+            <!-- <h2 class="section-title">
+                O Ensino Médio Alfa oferece formação completa para potencializar seu futuro!
+            </h2> -->
+
+            <p class="section-paragraph ">
+                Com uma equipe experiente, currículo diferenciado e acompanhamento individualizado, no Alfa incentivamos
+                uma rotina de estudos sólida, com simulados, oficinas de produção textuais, revisões e projetos de
+                aprofundamento que preparam para os principais vestibulares. </p>
+
+            <div class="cta-mobile-group d-flex flex-row justify-content-center align-items-center gap-3 mt-4 ">
+
+                <a href="https://atlasedu.com.br/sismat/modules/campaigns/dUJ1SExkQVZUNk01TlNrUnQwMnc5cWdJSlRWTnZRL29QRGtyNy8rc1VIUHk0VUNV/register?_gl=1*1wkmdbi*_gcl_au*MTE4Mzg1NTc0NS4xNzYyOTY1ODg5*_ga*MTY3MDYwOTE5NC4xNzYyOTY1ODkw*_ga_67ERN7M5J6*czE3NjMxNTEwOTkkbzIkZzEkdDE3NjMxNTEzMjUkajYwJGwwJGgw*_ga_TRSPS3N03M*czE3NjMxNTEwOTkkbzIkZzEkdDE3NjMxNTEzMjUkajYwJGwwJGgw"
+                    class="btn-lg section-cta" id="btn-iniciar-form-1">
+                    Clique aqui<br>
+                    E se inscreva
+                </a>
+
+                <img src="logo-bolsas.webp" loading="lazy" class="selo-bolsas" alt="Concurso de Bolsas">
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================================================================================
+        CARROSSEL DE ALUNOS
+    ================================================================================== -->
+    <section class="alunos-destaque py-2">
+        <div class="container">
+
+            <h3 class="text-center destaque-title">
+                Alunos Alfa em Destaque
+            </h3>
+
+
+        </div>
+        <div id="carouselAlunos" class="carousel slide d-md-none mt-4" data-bs-ride="carousel">
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="IMG/1.webp" loading="lazy" class="carousel-img" alt="">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="IMG/2.webp" loading="lazy" class="carousel-img" alt="">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="IMG/3.webp" loading="lazy" class="carousel-img" alt="">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="IMG/4.webp" loading="lazy" class="carousel-img" alt="">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="IMG/5.webp" loading="lazy" class="carousel-img" alt="">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="IMG/6.webp" loading="lazy" class="carousel-img" alt="">
+                </div>
+
+            </div>
+
+            <!-- Setas -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselAlunos" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselAlunos" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+            <!-- Indicadores -->
+            <div class="carousel-indicators custom-indicators">
+                <button type="button" data-bs-target="#carouselAlunos" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#carouselAlunos" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#carouselAlunos" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#carouselAlunos" data-bs-slide-to="3"></button>
+                <button type="button" data-bs-target="#carouselAlunos" data-bs-slide-to="4"></button>
+                <button type="button" data-bs-target="#carouselAlunos" data-bs-slide-to="5"></button>
+            </div>
+
+        </div>
+
+
+        <!-- DESKTOP/LAPTOP 100% WIDTH GRID -->
+        <div class="alunos-grid-full d-none d-md-grid">
+
+            <img src="IMG/1.webp" loading="lazy" class="aluno-full-img" alt="">
+            <img src="IMG/2.webp" loading="lazy" class="aluno-full-img" alt="">
+            <img src="IMG/3.webp" loading="lazy" class="aluno-full-img" alt="">
+
+            <img src="IMG/4.webp" loading="lazy" class="aluno-full-img" alt="">
+            <img src="IMG/5.webp" loading="lazy" class="aluno-full-img" alt="">
+            <img src="IMG/6.webp" loading="lazy" class="aluno-full-img" alt="">
+
+        </div>
+    </section>
+
+    <!-- ==================================================================================
+        BLOCO DO VÍDEO
+    ================================================================================== -->
+    <section class="video-section py-5 ">
+        <div class="container text-center">
+
+            <h3 class="destaque-title px-3">
+                O ensino nível Alfa por quem <br>
+                mais entende do assunto: nossos alunos.
+            </h3>
+
+
+            <div class="video-wrapper mt-4 mx-auto" id="videoArea">
+
+                <!-- IMAGEM PLACEHOLDER -->
+                <div class="video-placeholder" onclick="playVideo()">
+                    <img src="IMG/tbm.webp" loading="lazy" class="video-thumb" alt="Video Thumbnail">
+                    <!--  <div class="video-play-btn">
+                        <i class="bi bi-play-circle-fill"></i>
+                    </div> -->
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ==================================================================================
+        DIFERENCIAIS
+    ================================================================================== -->
+    <section class="diferenciais-section py-5">
+        <div class="container text-center">
+            <h3 class="section-title mb-3 destaque-title">Diferenciais do Terceirão<br>
+                e Pré-Vestibular do Alfa</h3>
+
+            <p class="section-paragraph py-4 ">
+                No Terceirão e no Pré-Vestibular, o estudante segue um cronograma comprovado, aprende a organizar seu
+                tempo e aprofunda o conteúdo visto em sala, intensificando o aprendizado.
+                A sistematização do estudo eo apoio próximo dos professores fazem a diferença, tornando a preparação
+                mais eficiente e alinhada aos objetivos de cada jovem.</p>
+            </p>
+
+
+            <div class="row g-2 justify-content-center px-3">
+
+                <div class="col-md-3 ">
+                    <div class="dif-card-1 h-100 dif-box">
+                        <img src="IMG/icon-1.png" loading="lazy" alt="" class="dif-icone pb-4">
+                        <h4 class="dif-title">Mais de 1000 aprovações em vestibulares e primeiros lugares nas principais
+                            universidades</h4>
+
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="dif-card-2 h-100 dif-box">
+                        <img src="IMG/icon-2.png" loading="lazy" alt="" class="dif-icone pb-4">
+                        <h4 class="dif-title">Destaque regional e nacional em desempenho acadêmico.</h4>
+
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="dif-card-3 h-100 dif-box">
+                        <img src="IMG/icon-3.png" loading="lazy" alt="" class="dif-icone pb-4">
+                        <h4 class="dif-title">Formação completa:<br> Alunos preparados para novos desafios da vida.</h4>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================================================================================
+        CTA FINAL
+    ================================================================================== -->
+    <section class="cta-final py-5 px-3">
+        <div class="container text-center">
+            <h3 class="cta-title mb-4 pb-4">
+                Venha descobrir porque o Alfa<br>
+                é o colégio que mais aprova.
+            </h3>
+
+            <div class="cta-mobile-group d-flex flex-row justify-content-center align-items-center gap-3 mt-4 ">
+
+                <a href="https://atlasedu.com.br/sismat/modules/campaigns/dUJ1SExkQVZUNk01TlNrUnQwMnc5cWdJSlRWTnZRL29QRGtyNy8rc1VIUHk0VUNV/register?_gl=1*1wkmdbi*_gcl_au*MTE4Mzg1NTc0NS4xNzYyOTY1ODg5*_ga*MTY3MDYwOTE5NC4xNzYyOTY1ODkw*_ga_67ERN7M5J6*czE3NjMxNTEwOTkkbzIkZzEkdDE3NjMxNTEzMjUkajYwJGwwJGgw*_ga_TRSPS3N03M*czE3NjMxNTEwOTkkbzIkZzEkdDE3NjMxNTEzMjUkajYwJGwwJGgw"
+                    class="btn-lg section-cta" id="btn-iniciar-form-1">
+                    Clique aqui<br>
+                    E se inscreva
+                </a>
+
+                <img src="IMG/logo-footer.png" loading="lazy" class="selo-bolsas" alt="Concurso de Bolsas">
+
+            </div>
+
+
+            <div class="cta-final-extra mt-4 py-3">
+
+                <a href="#" class="cta-final-btn">Confira o edital</a>
+                <a href="https://www.ensinoalfa.com.br/" class="cta-final-btn" id="btn-site">Ir para o site</a>
+
+                <!-- QUEBRA controlada -->
+                <div class="break"></div>
+
+                <a href="https://www.ensinoalfa.com.br/lp-concurso-de-bolsas/" class="cta-final-btn" id="btn-lp">Outros
+                    segmentos</a>
+
+            </div>
+
+            <img src="IMG/logo.png" loading="lazy" alt="Selo Bolsas" class="cta-selo cta-selo2 mt-4">
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+
+    <!-- FAVOR VERIFICAR SE O VÍDEO ESTÁ COM A INCORPORAÇÃO LIBERADA -->
+
+    <script>
+        function playVideo() {
+            document.getElementById("videoArea").innerHTML = `
+        <iframe width="100%" height="500"
+            src="https://www.youtube.com/embed/LzaP7dl1AY8?autoplay=1"
+            frameborder="0"
+            allow="autoplay; encrypted-media"
+            allowfullscreen
+            style="border-radius: 20px;">
+        </iframe>
+    `;
+        }
+    </script>
+</body>
+
+</html>

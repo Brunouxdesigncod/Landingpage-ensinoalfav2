@@ -1,0 +1,921 @@
+/* ============================================================
+   RESET & BASE
+============================================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Arial", sans-serif;
+    overflow-x: hidden;
+    background-color: #ffffff;
+    color: #333;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+body,
+html {
+    overflow-x: hidden !important;
+}
+
+/* Corrigir escrollamento no Mobile */
+@media (max-width: 786px) {
+
+    body,
+    html {
+        overflow-x: hidden !important;
+    }
+}
+
+
+
+
+/* carrosel */
+
+
+
+/* Remove o estilo padrão do bootstrap */
+.carousel-indicators [data-bs-target] {
+    box-sizing: content-box;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #d6d6d6 !important;
+    /* inativo */
+    margin: 0 4px;
+    border: none;
+    opacity: 1 !important;
+}
+
+/* Ativo — cor rosa igual à referência */
+.carousel-indicators .active {
+    background-color: #e6007e !important;
+}
+
+/* Desloca as bolinhas para fora do slide (como no print) */
+.custom-indicators {
+    position: relative;
+    bottom: -20px !important;
+}
+
+/* Remove aquela barrinha branca abaixo do slide */
+#carouselAlunos {
+    padding-bottom: 30px;
+    /* espaço para as bolinhas sem cortar */
+    background: #ffffff;
+    /* evita barra aparecendo */
+}
+
+
+/* imagem ocupando tudo */
+.carousel-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+
+/* SETA ANTERIOR BRANCA */
+.carousel-control-prev-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23ffffff' viewBox='0 0 16 16'%3E%3Cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L6.707 7l4.647 4.646a.5.5 0 0 1-.708.708l-5-5a.5.5 0 0 1 0-.708l5-5a.5.5 0 0 1 .708 0z'/%3E%3C/svg%3E") !important;
+    width: 34px;
+    height: 34px;
+    opacity: 1;
+}
+
+/* SETA PRÓXIMA BRANCA */
+.carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23ffffff' viewBox='0 0 16 16'%3E%3Cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l5 5a.5.5 0 0 1 0 .708l-5 5a.5.5 0 0 1-.708-.708L9.293 7 4.646 2.354a.5.5 0 0 1 0-.708z'/%3E%3C/svg%3E") !important;
+    width: 34px;
+    height: 34px;
+    opacity: 1;
+}
+
+
+
+/* Afastar as setas das bordas */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 50px;
+}
+
+
+/* INDICADORES FORA DO SLIDE */
+.custom-indicators {
+    position: relative;
+    bottom: -15px;
+    /* joga as bolinhas para baixo do slide */
+}
+
+/* Estilo das bolinhas */
+.custom-indicators button {
+    width: 10px;
+    height: 10px;
+    margin: 0 4px;
+    background-color: #c5c5c5;
+    border-radius: 50%;
+    border: none;
+}
+
+.carousel-indicators [data-bs-target] {
+    background-color: #eb1957;
+}
+
+/* Remover fundo estranho do Bootstrap */
+
+
+/* FONTS */
+
+/* Averta Black Italic.otf */
+@font-face {
+    font-family: "Averta Black Italic";
+    src: url("FONTS/Averta Black Italic.otf") format("opentype");
+    font-weight: 800;
+    font-style: italic;
+}
+
+/* Averta Black.otf */
+@font-face {
+    font-family: "Averta Black";
+    src: url("FONTS/Averta Black.otf") format("opentype");
+    font-weight: 800;
+    font-style: normal;
+}
+
+/* Averta Bold (1).otf */
+@font-face {
+    font-family: "Averta Bold (1)";
+    src: url("FONTS/Averta Bold (1).otf") format("opentype");
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* Averta Extra Bold Italic.otf */
+@font-face {
+    font-family: "Averta Extra Bold Italic";
+    src: url("FONTS/Averta Extra Bold Italic.otf") format("opentype");
+    font-weight: 300;
+    font-style: italic;
+}
+
+/* Averta Light.otf */
+@font-face {
+    font-family: "Averta Light";
+    src: url("FONTS/Averta Light.otf") format("opentype");
+    font-weight: 300;
+    font-style: normal;
+}
+
+/* Averta Regular Italic.otf */
+@font-face {
+    font-family: "Averta Regular Italic";
+    src: url("FONTS/Averta Regular Italic.otf") format("opentype");
+    font-weight: 200;
+    font-style: italic;
+}
+
+/* Averta Semibold.otf */
+@font-face {
+    font-family: "Averta Semibold";
+    src: url("FONTS/Averta Semibold.otf") format("opentype");
+    font-weight: 600;
+    font-style: normal;
+}
+
+/* Averta.otf */
+@font-face {
+    font-family: "Averta";
+    src: url("FONTS/Averta.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+/* ============================================================
+   L E A G U E  G O T H I C — nome exato do arquivo
+============================================================ */
+@font-face {
+    font-family: "LeagueGothic-Regular-VariableFont_wdth";
+    src: url("FONTS/LeagueGothic-Regular-VariableFont_wdth.ttf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+/* ============================================================
+   M Y R I A D  P R O — nome exato do arquivo
+============================================================ */
+@font-face {
+    font-family: "MyriadPro-Regular";
+    src: url("FONTS/MyriadPro-Regular.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* ============================================================
+   HERO / HEADER
+============================================================ */
+.hero-section {
+    position: relative;
+    height: 720px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.hero-content {
+    color: #fff;
+    padding-top: 40px;
+}
+
+.hero-title {
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1.0;
+    font-family: 'Averta', sans-serif;
+}
+
+.hero-subtitle {
+
+    font-size: 75px;
+    font-family: 'Averta Extra Bold Italic', sans-serif;
+    line-height: 84px;
+}
+
+
+.hero-divider {
+    width: 100%;
+    max-width: 320px;
+    /* você pode ajustar o tamanho se quiser */
+    height: 2px;
+    border: none;
+    margin: px 0;
+    background: linear-gradient(90deg,
+            #f4a055 0%,
+            /* laranja suave */
+            #ff6a00 15%,
+            /* laranja forte */
+            #e10086 50%,
+            /* rosa */
+            #9333ea 85%,
+            /* roxo vibrante */
+            #5b3fa3 100%
+            /* roxo escuro */
+        );
+    border-radius: 10px;
+    opacity: 1;
+    margin-top: 30px;
+}
+
+.hero-counter {
+    /* margin: 25px 0; */
+    font-size: 28px;
+    font-weight: 100 !important;
+    line-height: 1.1;
+    font-family: 'Averta Regular Italic', sans-serif;
+    margin-top: -20px;
+
+}
+
+.hero-counter strong {
+    font-size: 110px;
+    color: #fff;
+    font-family: 'Averta Extra Bold Italic', sans-serif;
+}
+
+/* .hero-cta {
+    padding: 16px 36px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+} */
+
+/* .hero-logo-col {
+    text-align: right;
+}
+
+.hero-logo {
+    max-width: 360px;
+    filter: drop-shadow(0 0 8px rgba(0,0,0,0.4));
+}
+ */
+/* ============================================================
+   BLOCO TEXTO + CTA
+============================================================ */
+.section-texto-cta {
+    background: #ffffff;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.section-paragraph {
+    font-size: 20px;
+    margin-top: 18px;
+    font-family: 'Averta' sans-serif;
+    color: #78788e;
+    padding: 0px 150px 0px 150px;
+
+}
+
+.section-cta {
+    font-size: 30px;
+    padding: 30px 42px;
+    border-radius: 8px;
+    font-family: 'Averta Extra Bold Italic', sans-serif;
+    line-height: 24px;
+    background-color: #f2a23a;
+    border: none;
+    text-transform: uppercase;
+    color: white;
+    text-decoration: none;
+    line-height: 32px;
+
+}
+
+
+
+.selo-bolsas {
+    width: 200px;
+}
+
+/* ============================================================
+   ALUNOS EM DESTAQUE (GRID DESKTOP)
+============================================================ */
+
+
+/* grid desktop */
+/* GRID FULLWIDTH - OCUPA TODA A TELA */
+/* GRID 100% utilizando CSS GRID */
+.alunos-grid-full {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 colunas iguais */
+    gap: 8px;
+    /* Ajuste o espaçamento entre as imagens */
+    margin-top: 30px;
+}
+
+/* Imagens */
+.aluno-full-img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: center center;
+    display: block;
+}
+
+
+.alunos-destaque {
+    background: #fff;
+}
+
+.destaque-title {
+    font-size: 30px;
+    font-weight: 700;
+    font-family: 'Averta Extra Bold Italic', sans-serif;
+    color: #79798f;
+
+}
+
+.aluno-card {
+    background: linear-gradient(135deg, #6a0dad, #ff7c2a);
+    border-radius: 18px;
+    padding: 18px;
+    text-align: center;
+    color: #fff;
+    max-width: 260px;
+}
+
+.aluno-foto {
+    width: 100%;
+    border-radius: 14px;
+    margin-bottom: 12px;
+}
+
+.badge-lugar {
+    font-size: 16px;
+    font-weight: 800;
+    background: #ffeb3b;
+    color: #3b0066;
+    padding: 6px 12px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.aluno-area {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.aluno-nome {
+    font-size: 16px;
+    margin-top: 6px;
+}
+
+/* ============================================================
+   CARROSSEL MOBILE
+============================================================ */
+.carousel .aluno-card {
+    max-width: 320px;
+}
+
+/* Ajustes dos botões do carrossel */
+
+
+/* ============================================================
+   VÍDEO
+============================================================ */
+
+
+.video-section {
+    background-color: #edeeef;
+
+
+}
+
+.video-wrapper {
+    position: relative;
+    max-width: 900px;
+}
+
+.video-placeholder {
+    position: relative;
+    cursor: pointer;
+}
+
+.video-thumb {
+    width: 100%;
+    border-radius: 20px;
+    display: block;
+}
+
+/* Botão play central */
+.video-play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 85px;
+    color: rgba(255, 255, 255, 0.9);
+    pointer-events: none;
+}
+
+.video-play-btn i {
+    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.6));
+}
+
+
+/* ============================================================
+   DIFERENCIAIS
+============================================================ */
+.diferenciais-section {
+    background: #f7f7f7;
+}
+
+
+.dif-card-1 {
+    background: #5e2b78;
+    padding: 50px 24px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.dif-card-2 {
+    background: #b10463;
+    padding: 50px 24px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.dif-card-3 {
+    background: #f0973a;
+    padding: 50px 24px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.dif-icone {
+    width: 140px;
+    margin-bottom: 16px;
+    margin: 0 auto;
+}
+
+.dif-title {
+    font-size: 22px;
+    font-weight: 400;
+    font-family: 'Averta Semibold' sans-serif;
+    text-align: center;
+    color: white;
+}
+
+.dif-text {
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+/* ============================================================
+   CTA FINAL
+============================================================ */
+.cta-final {
+    background: linear-gradient(110deg, #7f1bb3 0%, #c02078 45%, #f06c34 100%);
+    color: #fff;
+}
+
+.cta-title {
+    font-size: 42px;
+    font-weight: 800;
+    font-family: 'Averta Extra Bold Italic', sans-serif;
+    color: white;
+}
+
+/* BOTÕES FINAIS — estilo */
+
+
+/* MOBILE: tudo em coluna */
+/* @media (max-width: 768px) {
+    .cta-final-extra a {
+        flex-basis: 100% !important;
+        width: 100%;
+    }
+} */
+
+
+.cta-selo {
+    width: 290px;
+    margin: 0 auto;
+}
+
+/* ============================================================
+   RESPONSIVIDADE (BREAKPOINTS)
+============================================================ */
+/* BOTÕES */
+.cta-final-btn {
+    background: #7e0276;
+    color: #fff;
+    font-size: 25px;
+    font-weight: 300 !important;
+    padding: 16px 98px;
+    border-radius: 10px;
+    text-decoration: none;
+    text-align: center;
+    display: inline-block;
+    transition: 0.2s ease;
+    font-family: 'Averta Extra Bold Italic', sans-serif;
+
+}
+
+/* Container */
+.cta-final-extra {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+/* A mágica: força quebra */
+.cta-final-extra .break {
+    flex-basis: 100%;
+    /* força nova linha */
+    height: 0;
+    /* invisível */
+}
+
+/* Mobile → tudo em coluna */
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    /* Mesma lógica do desktop, apenas botões menores */
+    .cta-final-btn {
+        padding: 8px 30px 8px 30px !important;  /* ✔ fica do tamanho certo para caber ao lado */
+        font-size: 18px !important;
+        width: auto !important;         /* ✔ evita 100% */
+        display: inline-flex !important;
+        white-space: nowrap !important; /* ✔ evita quebra */
+        justify-content: center;
+    }
+
+    .cta-final-extra {
+        display: flex;
+        flex-wrap: wrap;                /* ✔ permite quebrar só quando queremos */
+        justify-content: center;
+        gap: 10px;
+    }
+
+    /* A MÁGICA: funciona no mobile exatamente como no desktop */
+    .cta-final-extra .break {
+        flex-basis: 100% !important;    /* ✔ força o botão 3 para baixo */
+        height: 0;
+    }
+}
+
+/* -----------------------------
+   TABLET / MD
+----------------------------- */
+@media (max-width: 991px) {
+    .hero-section {
+        height: auto;
+        padding: 60px 0;
+        text-align: center;
+    }
+
+    .hero-logo-col {
+        text-align: center;
+        margin-top: 30px;
+    }
+
+    .hero-title {
+        font-size: 32px;
+    }
+
+    .hero-subtitle {
+        font-size: 18px;
+    }
+
+    .hero-counter strong {
+        font-size: 34px;
+    }
+}
+
+/* -----------------------------
+   MOBILE
+----------------------------- */
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 80px 0;
+    }
+
+    .hero-title {
+        font-size: 28px;
+    }
+
+    .hero-subtitle {
+        font-size: 16px;
+    }
+
+    .hero-counter {
+        font-size: 20px;
+    }
+
+    .hero-counter strong {
+        font-size: 26px;
+    }
+
+    .hero-logo {
+        max-width: 200px;
+        margin: 0 auto;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+
+    .section-paragraph {
+        font-size: 16px;
+    }
+
+    .aluno-card {
+        max-width: 300px;
+    }
+
+    .dif-card {
+        padding: 22px;
+    }
+}
+
+/* -----------------------------
+   SUPER MOBILE
+----------------------------- */
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 20px;
+        text-align: left;
+        padding-left: 20px;
+    }
+
+    .hero-subtitle {
+        font-size: 32px;
+        text-align: left;
+        line-height: 38px;
+        padding-left: 20px;
+
+    }
+
+    .hero-divider {
+        width: 100%;
+        max-width: 160px;
+        /* você pode ajustar o tamanho se quiser */
+        height: 1px;
+        border: none;
+        margin: px 0;
+        background: linear-gradient(90deg,
+                #f4a055 0%,
+                /* laranja suave */
+                #ff6a00 15%,
+                /* laranja forte */
+                #e10086 50%,
+                /* rosa */
+                #9333ea 85%,
+                /* roxo vibrante */
+                #5b3fa3 100%
+                /* roxo escuro */
+            );
+        border-radius: 10px;
+        opacity: 1;
+        margin-top: 10px;
+        margin-left: 20px;
+    }
+
+    .hero-counter {
+        /* margin: 25px 0; */
+        font-size: 14px;
+        font-weight: 100 !important;
+        line-height: 1.1;
+        font-family: 'Averta Regular Italic', sans-serif;
+        margin-top: -20px;
+        text-align: left;
+        padding-left: 20px;
+
+    }
+
+    .hero-counter strong {
+        font-size: 60px;
+        color: #fff;
+        font-family: 'Averta Extra Bold Italic', sans-serif;
+    }
+
+
+    .cta-selo {
+        width: 190px;
+        display: block;
+        margin-left: 0;
+        margin-right: auto;
+        /* força o alinhamento à esquerda */
+        padding-left: 20px;
+    }
+    .cta-selo2 {
+    width: 190px;
+    margin: 0 auto;
+}
+
+
+    .section-paragraph {
+        font-size: 20px;
+        margin-top: 18px;
+        font-family: 'Averta' sans-serif;
+        color: #78788e;
+        padding: 20px;
+
+    }
+
+    .section-cta {
+        font-size: 24px;
+        padding: 10px 15px;
+        border-radius: 8px;
+        font-family: 'Averta Extra Bold Italic', sans-serif;
+        line-height: 24px;
+        background-color: #f2a23a;
+        border: none;
+        text-transform: uppercase;
+        color: white;
+        text-decoration: none;
+        line-height: 32px;
+
+    }
+
+    .selo-bolsas {
+        width: 150px;
+    }
+
+    .hero-logo {
+        max-width: 160px;
+    }
+
+    .cta-final-btn {
+        width: 100%;
+    }
+
+    .cta-final-btn {
+    background: #7e0276;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 300 !important;
+    padding: 16px 98px;
+    border-radius: 10px;
+    text-decoration: none;
+    text-align: center;
+    display: inline-block;
+    transition: 0.2s ease;
+    font-family: 'Averta Extra Bold Italic', sans-serif;
+
+}
+
+    /* .cta-final-extra .btn {
+        width: 100%;
+    } */
+
+    .destaque-title {
+        font-size: 30px;
+        font-weight: 700;
+        font-family: 'Averta Extra Bold Italic', sans-serif;
+        color: #79798f;
+
+    }
+
+    .dif-title {
+        font-size: 17px;
+        line-height: 1.28;
+        text-align: left !important;
+        font-family: 'Averta Semibold' sans-serif;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .video-section .container {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .video-wrapper {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .video-placeholder,
+    .video-thumb,
+    #videoArea iframe {
+        width: 100% !important;
+        height: auto;
+        border-radius: 0 !important;
+        /* remove curvas se quiser igual à referência */
+        display: block;
+    }
+}
+
+
+/* MOBILE — ícone à esquerda, texto ao lado */
+@media (max-width: 768px) {
+
+    .dif-box {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 18px;
+        text-align: left !important;
+    }
+
+    .dif-icone {
+        width: 100px !important;
+        /* ícone menor como na referência */
+        margin: 0 !important;
+        flex-shrink: 0;
+
+    }
+
+
+
+    /* Ajustar padding dos cards no mobile */
+    .dif-card-1,
+    .dif-card-2,
+    .dif-card-3 {
+        padding: 20px !important;
+    }
+
+    .cta-title {
+        font-size: 26px;
+        font-weight: 800;
+        font-family: 'Averta Extra Bold Italic', sans-serif;
+        color: white;
+    }
+
+    
+
+
+}
